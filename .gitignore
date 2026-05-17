@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# SQLite DB
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit / FastAPI artifacts
+.streamlit/secrets.toml
+.pytest_cache/
+.coverage
+.cache/
+
+# Build / dist
+dist/
+build/
